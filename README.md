@@ -1,16 +1,16 @@
 # Linear System Solver (MATLAB)
 
-Gaussian Elimination aur Gauss-Jordan method se linear systems solve karne wali MATLAB app.
+A MATLAB app that solves linear systems using Gaussian Elimination and the Gauss-Jordan method.
 
 ## Features
-- GUI mein editable augmented matrix (1 se 8 equations aur unknowns)
-- Partial pivoting ke sath step-by-step REF aur RREF
-- Unique / Infinite / No solution ki pehchan (rank se)
-- 5 ready-made examples
+- GUI with an editable augmented matrix (1 to 8 equations and unknowns)
+- Step-by-step REF and RREF with partial pivoting
+- Detects unique, infinite, or no solution using matrix rank
+- 5 built-in examples
 
-## Run kaise karein
-MATLAB mein project folder kholein, phir:
+## How to Run
+Open the project folder in MATLAB, then run one of these:
 
-- `LinearSystemApp` : GUI
-- `LinearSystemSolver` : command window version
-- `TestAllCases` : 5 test cases
+- `LinearSystemApp`: graphical interface
+- `LinearSystemSolver`: command window version
+- `TestAllCases`: runs 5 test cases
