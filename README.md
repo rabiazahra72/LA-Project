@@ -14,3 +14,5 @@ Open the project folder in MATLAB, then run one of these:
 - `LinearSystemApp`: graphical interface
 - `LinearSystemSolver`: command window version
 - `TestAllCases`: runs 5 test cases
+- ## Screenshot
+![App screenshot](screenshot.png)
